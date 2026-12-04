@@ -15,7 +15,7 @@
   <a href="https://github.com/farzankhanx/StorageSenseX/issues">Report a problem</a>
 </p>
 
-![Dashboard](screenshots/dashboard.jpg)
+![StorageSense X — free PC cleaner and storage analyzer for Windows](screenshots/banner.jpg)
 
 ## Features
 
@@ -32,6 +32,8 @@
 
 ## Screenshots
 
+![Dashboard](screenshots/dashboard.jpg)
+
 | Installed Apps | Storage Explorer |
 |---|---|
 | ![Installed apps](screenshots/installed-apps.jpg) | ![Storage explorer](screenshots/storage-explorer.jpg) |
@@ -39,8 +41,6 @@
 | ![Cleaner](screenshots/cleaner.jpg) | ![Leftover folders](screenshots/leftover-folders.jpg) |
 | **Startup & Speed** | **Drivers** |
 | ![Startup and speed](screenshots/startup-speed.jpg) | ![Drivers](screenshots/drivers.jpg) |
-| **Hindi** | **Arabic (RTL)** |
-| ![Hindi](screenshots/hindi.jpg) | ![Arabic](screenshots/arabic-rtl.jpg) |
 
 ## Download & run
 
